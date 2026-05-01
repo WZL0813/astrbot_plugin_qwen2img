@@ -1,0 +1,52 @@
+{
+  "qwen2api_base_url": {
+    "description": "qwen2API 服务地址",
+    "type": "string",
+    "hint": "qwen2API 服务的 URL，默认 http://127.0.0.1:7860",
+    "obvious_hint": true,
+    "default": "http://127.0.0.1:7860"
+  },
+  "api_key": {
+    "description": "qwen2API API Key",
+    "type": "string",
+    "hint": "与 qwen2API 的 API_KEYS 配置配合使用，留空则使用默认值 YOUR_API_KEY",
+    "default": ""
+  },
+  "model": {
+    "description": "图片生成模型",
+    "type": "string",
+    "hint": "qwen2API 支持 dall-e-3、dall-e-2、qwen-image 等别名，实际均映射到 qwen3.6-plus",
+    "default": "dall-e-3"
+  },
+  "image_size": {
+    "description": "生成图片分辨率",
+    "type": "string",
+    "hint": "支持 1024x1024、16:9、9:16、4:3、3:4 等比例，分辨率范围 256-2048",
+    "default": "1024x1024",
+    "options": [
+      "1024x1024",
+      "1024x1792",
+      "1792x1024",
+      "1024x768",
+      "768x1024"
+    ]
+  },
+  "image_n": {
+    "description": "生成图片数量",
+    "type": "int",
+    "hint": "每次生成的图片数量，范围 1-4",
+    "default": 1
+  },
+  "request_timeout_sec": {
+    "description": "HTTP 请求超时（秒）",
+    "type": "float",
+    "hint": "图片生成可能较慢，建议 120-300 秒",
+    "default": 120
+  },
+  "request_retry_count": {
+    "description": "HTTP 请求重试次数",
+    "type": "int",
+    "hint": "遇到 429、5xx 或网络超时时的重试次数，0 表示不重试",
+    "default": 1
+  }
+}

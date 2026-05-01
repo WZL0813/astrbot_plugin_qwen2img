@@ -1,0 +1,6 @@
+name: astrbot_plugin_qwen2img
+display_name: qwen2API 图片生成工具
+desc: 通过 qwen2API 调用千问图片生成能力
+version: v1.0.0
+author: WZL0813
+repo: https://github.com/WZL0813/astrbot_plugin_qwen2img
